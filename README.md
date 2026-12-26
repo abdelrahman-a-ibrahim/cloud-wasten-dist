@@ -41,10 +41,11 @@ Intel Macs are not supported.
 ## Use
 
 ```sh
-wasten demo                      # sample report, no AWS account needed
-wasten iam-policy                # the read-only permissions a scan needs
-wasten scan                      # scan every enabled region
-wasten scan -o report.html       # write a report you can share
+wasten demo                         # sample report, no AWS account needed
+wasten demo -o report.html --open   # the same sample as a web page
+wasten iam-policy                   # the read-only permissions a scan needs
+wasten scan                         # scan every enabled region
+wasten scan -o report.html --open   # save a web page you can share, and open it
 ```
 
 `wasten scan` uses your existing AWS credentials (`AWS_PROFILE`, `aws configure`
