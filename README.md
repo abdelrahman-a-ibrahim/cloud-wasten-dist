@@ -13,7 +13,7 @@ This repository holds the downloads. The source code is not public.
 brew install abdelrahman-a-ibrahim/tap/wasten
 ```
 
-**Linux (x86-64)**
+**Linux (x86-64 and Arm)**
 
 ```sh
 curl -fsSL https://github.com/abdelrahman-a-ibrahim/cloud-wasten-dist/releases/latest/download/install.sh | sh
@@ -22,7 +22,7 @@ curl -fsSL https://github.com/abdelrahman-a-ibrahim/cloud-wasten-dist/releases/l
 The script checks the SHA-256 checksum and installs to `~/.local/bin`. It needs
 no root access and also works on macOS.
 
-Not supported yet: Windows, Intel Macs and Linux on Arm. Linux needs glibc 2.28
+Not supported yet: Windows and Intel Macs. Linux needs glibc 2.28
 or newer (Ubuntu 20.04, Debian 10, RHEL 8, Amazon Linux 2023 and later).
 
 ## Use
