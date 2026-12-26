@@ -22,8 +22,21 @@ curl -fsSL https://github.com/abdelrahman-a-ibrahim/cloud-wasten-dist/releases/l
 The script checks the SHA-256 checksum and installs to `~/.local/bin`. It needs
 no root access and also works on macOS.
 
-Not supported yet: Windows and Intel Macs. Linux needs glibc 2.28
-or newer (Ubuntu 20.04, Debian 10, RHEL 8, Amazon Linux 2023 and later).
+Linux needs glibc 2.28 or newer (Ubuntu 20.04, Debian 10, RHEL 8, Amazon Linux
+2023 and later).
+
+**Windows (64-bit)**, in PowerShell:
+
+```powershell
+irm https://github.com/abdelrahman-a-ibrahim/cloud-wasten-dist/releases/latest/download/install.ps1 | iex
+```
+
+The script checks the SHA-256 checksum, installs to
+`%LOCALAPPDATA%\Programs\wasten` and adds that folder to your PATH. It needs no
+administrator rights. Tested on Windows Server 2022 and 2025. The program is not
+code-signed yet, so some antivirus tools may ask about it.
+
+Intel Macs are not supported.
 
 ## Use
 
@@ -53,8 +66,9 @@ Issues are public, so remove account IDs, resource names and credentials first.
 
 ## Uninstall
 
-`brew uninstall wasten`, or for the script:
-`rm -rf ~/.local/lib/wasten ~/.local/bin/wasten`
+- Homebrew: `brew uninstall wasten`
+- Linux script: `rm -rf ~/.local/lib/wasten ~/.local/bin/wasten`
+- Windows: `Remove-Item -Recurse "$env:LOCALAPPDATA\Programs\wasten"`
 
 ## License
 
