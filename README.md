@@ -38,6 +38,9 @@ code-signed yet, so some antivirus tools may ask about it.
 
 Intel Macs are not supported.
 
+**Update:** run `brew upgrade wasten`, or the same install command again on Linux and
+Windows.
+
 ## Use
 
 ```sh
